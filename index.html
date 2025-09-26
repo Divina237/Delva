@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="Js.js" />
+    <link rel="stylesheet" href="lien de mon CDN.css" />
+    <title>Divina Shop</title>
+</head>
+<body>
+    <header height="300">
+        <nav class="navbar">
+            <a class="logo" href="index.html">
+                <img src="images/logo.png" alt="Divina Shop">
+            </a>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul id="toggle-btn" class="nav-links">
+                <li><a href="#bijoux">Bijoux</a></li>
+                <li><a href="#sacs">Sacs</a></li>
+                <li><a href="#chaussures">Chaussures</a></li>
+                <li><a href="#avis">Avis</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+            <div>
+                <h4><i class="fa-solid fa-phone"></i>&nbsp;Contactez-nous: 651776115/620759559 </h4>
+            </div>
+    </header>
+        <section class="carrousel">
+            <div class="images">
+                <img class="slider.item" src="images/image1.jpg" width="330" height="500"/>
+                <img class="slider.item" src="images/image2.jpg" width="330" height="500"/>
+                <img class="slider.item" src="images/image3.jpg" width="330" height="500"/>
+                <img class="slider.item" src="images/image4.png" width="330" height="500"/>
+            </div>
+            <div class="fleches">
+                <span><i id="gauche" class="fa-solid fa-angle-left fa-2xl"></i></span>
+                <span><i id="droite" class="fa-solid fa-angle-right fa-2xl"></i></span>
+            </div>
+        </section>
+        <section class="articles">
+            <h1>Bienvenue sur Divina Shop</h1>
+            <p>Des bijoux élégants, des sacs à main tendance et des chaussures chics(mixtes) - faits pour sublimer chaque tenue.</p>
+            <p class="slogan">Votre satisfaction est notre priorité</p>
+            <a href="#bijoux" class="btn">Decouvrir nos produits</a>
+            <div class="images/articles.jpg" alt="Bijoux et accessoires divins"></div>
+        </section>
+        <section id="bijoux" class="products">
+            <h2>Nos Bijoux</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="images/bijou1.jpg" alt="Collier doré">
+                    <h3>Collier doré</h3>
+                    <p>8.000 FCFA</p>
+                </div>
+                <div class="card">
+                    <img src="images/bijou2.jpg" alt="Bracelet argenté">
+                    <h3>Bracelet argenté</h3>
+                    <p>6.000 FCFA</p>
+                </div>
+            </div>
+        </section>
+        <section id="sacs" class="products">
+            <h2>Nos Sacs à main</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="images/sac1.jpg" alt="Sac en cuir noir">
+                    <h3>Sac en cuir noir</h3>
+                    <p>5.000 FCFA</p>
+                </div>
+                <div class="card">
+                    <img src="images/sac2.jpg" alt="Sac à main jovial">
+                    <h3>Sac à main jovial</h3>
+                    <p>5.000 FCFA</p>
+                </div>
+            </div>    
+        </section>
+        <section id="chaussures" class="produits">
+            <h2>Nos Chaussures</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="images/chaussure1.jpg" alt="Air-force noirs">
+                    <h3>Air-force noirs</h3>
+                    <p>11.000 FCFA</p>
+                </div>
+                <div class="card">
+                    <img src="images/chaussure2.jpg" alt="Shoes chics">
+                    <h3>Shoes chics</h3>
+                    <p>15.000 FCFA</p>
+                </div>
+            </div>
+        </section>
+        <section id="avis" class="avis">
+            <h2>Avis de nos clients(es)</h2>
+            <div class="grid">
+                <div class="avis-card">
+                    <p>"Magnifiques bijoux, je suis ravie de mon achat !"</p>
+                    <h4>- Sarah</h4>
+                </div>
+                <div class="avis-card">
+                    <p>"Les sacs sont de bonne qualité. Livraison rapide."</p>
+                    <h4>-Alma</h4>
+                </div>
+                <div class="avis-card">
+                    <p>"J'adore mes nouvelles chaussures, bien confortables."</p>
+                    <h4>- Naomie</h4>
+                </div>
+            </div>
+            <button>Plus d'avis clients ici</button>
+        </section>
+        <section id="contact" class="contact">
+            <h2>Contactez-nous</h2>
+            <form>
+                <input type="text" placeholder="Votre nom" required>
+                <input type="email" placeholder="Votre email" required>
+                <textarea placeholder="Votre message" required></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+        <footer>
+            <p>&copy; 2025 Divina shop - Tous droits réservés</p>
+        </footer>
+</body>
+</html>
